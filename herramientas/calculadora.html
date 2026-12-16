@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es-AR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Cuánto cuesta traerlo? · China a Argentina</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f3;color:#162e36;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1150px;padding:30px 22px 40px;margin:auto}
+h1{font-size:clamp(1.8rem,4vw,2.9rem);letter-spacing:-.045em;line-height:1.12;margin:9px 0 15px}
+h2{font-size:1.24rem;margin:0 0 12px;letter-spacing:-.02em}p{margin:5px 0 14px}.kicker{color:#126956;font-weight:750;letter-spacing:.12em;font-size:.78rem}
+header p,small,.hint{font-size:.9rem;color:#466171}header p{max-width:78ch}
+.actions,.pair{display:flex;flex-wrap:wrap;gap:8px}.actions{margin:16px 0}button{border:1px solid #bed1cb;border-radius:7px;background:#fff;color:#13473e;font:inherit;font-weight:620;font-size:.9rem;padding:9px 14px;cursor:pointer}
+button:first-child{background:#155447;color:#fff}button:hover{box-shadow:0 1px 4px #142c3833}
+button:focus-visible,input:focus{outline:3px solid #e29b36;outline-offset:1px}
+.layout{display:grid;grid-template-columns:1fr 1.05fr;align-items:start;gap:18px}
+section,details{background:#fff;padding:20px;border-radius:13px;border:1px solid #d9e3e1;margin-bottom:14px}
+label{display:grid;grid-template-columns:1fr minmax(95px,33%);align-items:center;gap:10px;margin:7px 0;font-size:.93rem}
+input{padding:8px;border:1px solid #acc5c5;border-radius:6px;color:#174b69;background:#f1f8fb;font:inherit;font-variant-numeric:tabular-nums;text-align:right;min-width:0;width:100%}
+input:invalid{border-color:#ae3e28;background:#fff2ed}summary{cursor:pointer;font-weight:700}
+.report{background:#102f3c;color:#fff;box-shadow:0 5px 15px #082c3417}
+.report small{color:#c5dedf}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 16px}
+.metrics div{background:#214651;border-radius:10px;padding:12px;overflow-wrap:anywhere}
+.metrics strong{display:block;font-size:clamp(1.16rem,2.15vw,1.65rem);font-variant-numeric:tabular-nums}
+#status{padding:12px;border-radius:8px;background:#d2f3e4;color:#124635;font-weight:680}#status.alert{background:#fff0d5;color:#763c04}
+table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+th,td{text-align:right;vertical-align:top;padding:8px 3px;border-bottom:1px solid #dce7e6;overflow-wrap:anywhere}
+th:first-child,td:first-child{text-align:left;width:40%}thead{color:#466171}th{font-weight:620}
+#mode{color:#805004;background:#fff2d8;border-radius:6px;display:inline-block;padding:5px 9px;font-size:.83rem;margin:2px 0 14px}
+#err{color:#8f2713;font-weight:700}#err:empty{display:none}.neg{color:#a5341a;font-weight:bold}
+.hint{margin:10px 0 0}footer{padding-top:7px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}main{padding:20px 12px}section,details{padding:16px}}
+@media(max-width:420px){label{font-size:.85rem}th,td{font-size:.79rem} .metrics div{padding:9px}}
+@media print{body{background:white;font-size:10pt}main{padding:0}.layout{grid-template-columns:1fr 1fr;gap:10px}.actions,details{display:none}h1{font-size:22pt}section{padding:9px;break-inside:avoid}input,label,td,th,.hint{padding:2px;font-size:9pt}label{margin:2px}.report,.report small,.metrics div{background:white;color:#162e36;box-shadow:none}.metrics strong{font-size:13pt}}
+</style>
+<main>
+<header><div class="kicker">CHINA → ARGENTINA &nbsp; / &nbsp; REVENTA</div>
+<h1>¿Cuánto cuesta traerlo?</h1>
+<p>Compará el lote base con una suba de flete, más fallas y otro tipo de cambio. Ingresá los totales de la cotización en USD equivalentes y los importes de venta en pesos argentinos. No sube datos a internet.</p>
+</header>
+<div class="actions"><button id="sample">Cargar ejemplo</button><button id="clear">Empezar en blanco</button><button id="csv">Exportar CSV</button><button id="print">Imprimir o guardar PDF</button></div>
+<div id="mode">Ejemplo ficticio · 100 soportes · sin cotización real</div>
+<div class="layout">
+<div id="inputs"></div>
+<div>
+<section class="report" aria-live="polite"><h2>Resultado del lote base</h2>
+<div id="metrics" class="metrics"></div><div id="status"></div>
+</section>
+<section><h2>Qué cambia si algo sale peor</h2><p id="err" role="alert"></p>
+<table><thead><tr><th scope="col">Indicador</th><th scope="col">Base</th><th scope="col">Adverso</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="hint">Se mantienen los otros montos en USD y los gastos locales en ARS. Si cambia el flete o la valoración, reemplazá también los tributos cotizados. El margen es anterior a fijos e impuesto al resultado.</p></section>
+<details open><summary>Cómo interpretar los números</summary>
+<p class="hint">Caja incluye todos los desembolsos cargados hasta recibir. El costo económico resta sólo créditos que esperás computar. Si hay dudas, dejá el crédito en cero. La contribución supone vender las unidades aptas al precio indicado.</p>
+<p class="hint">El precio objetivo es neto. Un CPA máximo negativo indica que el objetivo no se alcanza ni sin publicidad. El costo puesto máximo usa tu gasto publicitario previsto.</p>
+</details>
+</div></div>
+<footer><small>Estimación educativa para un producto por vez. No liquida impuestos ni determina si se permite importar. Verificá la vía, la moneda, la condición fiscal y los documentos antes de pagar. Los cambios se pierden al cerrar, exportá para conservarlos.</small></footer>
+</main>
+<script>
+"use strict";
+const groups=[
+["1 · Pedido y transporte",[
+["qty","Unidades compradas",100],["loss","Unidades no vendibles",5],["unit","Precio unitario · USD",3],["origin","Gastos de origen · USD",35],["ship","Flete internacional · USD",130],["ins","Seguro · USD",5]
+],"Si el precio ya incluye algún gasto, cargá sólo el faltante. Usá enteros para cantidades."],
+["2 · Otros pagos del lote",[
+["local","Destino, despacho y entrega · USD",70],["qc","Control, banco y extras · USD",30],["tax","Tributos y percepciones totales · USD",160],["credit","De ese total, computable · USD",80]
+],"El crédito es parte de los tributos ingresados. Confirmá su uso con tu contador. Ingresá cero cuando un rubro no corresponda."],
+["3 · Venta por unidad",[
+["fx","Conversión · ARS por USD",1500],["price","Ingreso neto · ARS",18000],["rate","Cargos sobre ingreso neto · %",15],["vars","Otros variables · ARS",1650],["ads","Publicidad por venta · ARS",1350],["target","Margen objetivo · %",10]
+],"Cargá 15 para indicar 15%. Usá el ingreso después de descuentos y el tratamiento fiscal de tu caso. Evitá duplicar comisiones."],
+["4 · Escenario adverso",[
+["up","Aumento del flete · %",30],["more","Bajas adicionales · unidades",5],["fxup","Suba de ARS por USD · %",10]
+],"Para aislar una variable, dejá las otras dos en cero."] ];
+const fields=groups.flatMap(g=>g[1]);
+function calculate(d){
+  for(const [key,title] of fields){
+    if(!Number.isFinite(d[key])||d[key]<0) throw Error("Revisá el campo «"+title+"».");
+    if(["qty","loss","more"].includes(key)&&!Number.isSafeInteger(d[key])) throw Error("Usá unidades enteras.");
+  }
+  if(d.qty<=d.loss || d.qty-d.loss<=d.more) throw Error("Cada escenario debe conservar al menos una unidad vendible.");
+  if(d.credit>d.tax) throw Error("El crédito no puede superar los tributos totales.");
+  if(!d.fx||!d.price)throw Error("El tipo de cambio y el ingreso deben ser positivos.");
+  if(d.rate+d.target>=100)throw Error("Cargos y margen objetivo deben sumar menos del 100%.");
+  const cash=d.qty*d.unit+d.origin+d.ship+d.ins+d.local+d.qc+d.tax;
+  const cost=cash-d.credit, n=d.qty-d.loss, unitUSD=cost/n, unitARS=unitUSD*d.fx;
+  const pct=1-d.rate/100,goal=pct-d.target/100;
+  const gain=d.price*pct-d.vars-d.ads-unitARS;
+  const result={cash,cost,n,unitUSD,unitARS,gain,margin:gain/d.price*100,
+    minprice:(unitARS+d.vars+d.ads)/goal,maxads:d.price*goal-d.vars-unitARS,
+    maxcost:d.price*goal-d.vars-d.ads,total:gain*n};
+  if(!Object.values(result).every(Number.isFinite))throw Error("Importe demasiado grande. Revisá los datos.");
+  return result;
+}
+function scenario(d){
+  const base=calculate(d);
+  const adverse=calculate({...d,ship:d.ship*(1+d.up/100),loss:d.loss+d.more,more:0,fx:d.fx*(1+d.fxup/100)});
+  return [base,adverse];
+}
+const labels=[["cash","Caja al recibir","USD"],["cost","Costo económico","USD"],["n","Vendibles","u."],["unitUSD","Costo unitario","USD"],["unitARS","Costo unitario","ARS"],["gain","Contribución por unidad","ARS"],["margin","Margen","%"],["minprice","Precio neto objetivo","ARS"],["maxads","CPA máximo para el objetivo","ARS"],["maxcost","Costo puesto máximo","ARS"],["total","Contribución del lote","ARS"]];
+const $=id=>document.getElementById(id);
+const num=(v,unit)=>v.toLocaleString("es-AR",{minimumFractionDigits:unit==="u."?0:2,maximumFractionDigits:2});
+const integers=["qty","loss","more"];
+$("inputs").innerHTML=groups.map(([title,items,desc])=>'<section><h2>'+title+'</h2>'+items.map(([key,label,val])=>'<label for="'+key+'">'+label+'<input type="number" required min="0" inputmode="'+(integers.includes(key)?"numeric":"decimal")+'" step="'+(integers.includes(key)?"1":"any")+'" id="'+key+'" value="'+val+'"></label>').join("")+'<p class="hint">'+desc+'</p></section>').join("");
+let current=null;
+function render(){
+  const d=Object.fromEntries(fields.map(([k])=>[k,$(k).valueAsNumber]));
+  try{
+    const [a,b]=scenario(d);
+    current={d,a,b};
+    $("err").textContent="";
+    $("metrics").innerHTML=[0,3,5,6].map(i=>{const [k,label,unit]=labels[i];return "<div><small>"+label+" · "+unit+"</small><strong>"+num(a[k],unit)+"</strong></div>"}).join("");
+    const warn=b.margin+1e-9<d.target;
+    $("status").className=warn?"alert":"";
+    $("status").textContent=a.margin+1e-9<d.target?"La base queda debajo del objetivo.":warn?"La base cumple. El escenario adverso queda debajo del objetivo.":"Ambos escenarios alcanzan el objetivo de contribución.";
+    $("rows").innerHTML=labels.map(([k,label,unit])=>'<tr><th scope="row">'+label+' · '+unit+'</th>'+[a,b].map(x=>'<td class="'+(x[k]<0?"neg":"")+'">'+num(x[k],unit)+'</td>').join("")+"</tr>").join("");
+  }catch(e){
+    current=null;$("metrics").textContent="";$("rows").textContent="";$("err").textContent=e.message;$("status").className="alert";$("status").textContent=e.message;
+  }
+  $("csv").disabled=!current;$("print").disabled=!current;
+}
+$("inputs").addEventListener("input",()=>{$("mode").textContent="Valores editados · comprobá si quedan cifras de ejemplo";render()});
+$("sample").onclick=()=>{for(const [k,,v]of fields)$(k).value=v;$("mode").textContent="Ejemplo ficticio · 100 soportes · sin cotización real";render()};
+$("clear").onclick=()=>{for(const [k]of fields)$(k).value="";$("mode").textContent="Datos propios · completá cada campo o indicá cero si no aplica";render()};
+$("print").onclick=()=>window.print();
+$("csv").onclick=()=>{
+  if(!current)return;
+  const {d,a,b}=current;
+  const number=v=>String(Number(v.toFixed(6))).replace(".",",");
+  const lines=[["Entrada","Valor"],...fields.map(([k,title])=>[title,number(d[k])]),[],["Indicador","Base","Adverso"],...labels.map(([k,l,u])=>[l+" ("+u+")",number(a[k]),number(b[k])])];
+  const csv=lines.map(row=>row.join(";")).join("\r\n");
+  const url=URL.createObjectURL(new Blob(["\ufeff",csv],{type:"text/csv;charset=utf-8;"}));
+  const link=document.createElement("a");link.href=url;link.download="escenarios-importacion.csv";link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+render();
+</script>
+</html>

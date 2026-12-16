@@ -1,0 +1,9 @@
+Pedido;SKU;Concepto;Moneda;Presupuesto;Real;Diferencia real menos presupuesto;Fecha de pago;Tipo ARS por unidad de moneda;Computable confirmado;Fecha de uso del crédito;Documento;Responsable;Estado
+Ejemplo ficticio;SOP-01;Mercadería;USD;300;;;;;;;;;Pendiente
+Ejemplo ficticio;SOP-01;Origen;USD;35;;;;;;;;;Pendiente
+Ejemplo ficticio;SOP-01;Flete;USD;130;;;;;;;;;Pendiente
+Ejemplo ficticio;SOP-01;Seguro;USD;5;;;;;;;;;Pendiente
+Ejemplo ficticio;SOP-01;Destino;USD;70;;;;;;;;;Pendiente
+Ejemplo ficticio;SOP-01;Control;USD;30;;;;;;;;;Pendiente
+Ejemplo ficticio;SOP-01;Tributos definitivos;USD;80;;;;;;;;;Pendiente
+Ejemplo ficticio;SOP-01;Créditos estimados;USD;80;;;;;;;;;Pendiente

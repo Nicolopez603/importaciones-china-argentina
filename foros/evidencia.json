@@ -1,0 +1,819 @@
+{
+  "revision": "16/12/2026",
+  "temas": {
+    "personal": [
+      "Compras personales y seguimiento",
+      "argentina/uso-personal.md",
+      "Compra personal",
+      "Cómo distinguir el transportista del vendedor, controlar el cupo y pedir una liquidación."
+    ],
+    "comercial": [
+      "Reventa, insumos y situación fiscal",
+      "argentina/monotributo.md",
+      "Reventa",
+      "Qué se sabe del negocio y qué pregunta todavía no está contestada."
+    ],
+    "proveedores": [
+      "Proveedores, agentes y demanda",
+      "china/proveedores.md",
+      "Proveedores",
+      "Qué información pedir antes de elegir fábrica, agente y canal."
+    ],
+    "flete": [
+      "Flete, Incoterms y cargos en destino",
+      "logistica/transporte.md",
+      "Logística",
+      "Qué tramos quedaron fuera y cómo volver a cotizar el viaje completo."
+    ],
+    "calidad": [
+      "Muestras, calidad y disputas",
+      "china/calidad.md",
+      "Calidad y reclamos",
+      "Qué prueba hubiera ayudado y qué se desconoce sobre el resultado final."
+    ]
+  },
+  "fichas": [
+    {
+      "id": "P01",
+      "tema": "personal",
+      "red": "3DGames",
+      "fecha": "11/11/2025",
+      "tipo": "Pregunta",
+      "titulo": "El portal rechaza el seguimiento",
+      "links": [
+        "https://foros.3dgames.com.ar/threads/921343-puerta-a-puerta-correo-argentino-leer-posts-1-y-2/page2115"
+      ],
+      "observacion": "En la página 2115 se cita a un comprador de AliExpress con una guía que no encaja en el formato de ePago. También pregunta cuántos envíos consume un carrito.",
+      "accion": "Conservá el identificador completo y pedí la referencia del operador local. No recortes la guía para que pase la validación.",
+      "limite": "La pregunta no acredita el canal ni los cupos computados.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P02",
+      "tema": "personal",
+      "red": "3DGames",
+      "fecha": "14/04/2026",
+      "tipo": "Relato citado",
+      "titulo": "Cobro en la tienda y otro aviso",
+      "links": [
+        "https://foros.3dgames.com.ar/threads/921343-puerta-a-puerta-correo-argentino-leer-posts-1-y-2/page2137"
+      ],
+      "observacion": "En la página 2137 se discuten cargos de impuestos mostrados por la tienda, cambios de operador y dudas por un segundo cobro.",
+      "accion": "Guardá la orden con el concepto original, moneda y comprobante. Pedí la imputación de cada cargo para esa guía.",
+      "limite": "Parte del texto cita mensajes anteriores. No consta una doble percepción comprobada.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P03",
+      "tema": "personal",
+      "red": "3DGames",
+      "fecha": "22/06/2025",
+      "tipo": "Pregunta",
+      "titulo": "Una comunicación con dos interpretaciones",
+      "links": [
+        "https://foros.3dgames.com.ar/threads/1104546-aliexpress-mailamericas"
+      ],
+      "observacion": "El hilo dedicado a MailAmericas compara el texto de un correo y el de su adjunto. Los participantes discuten qué ocurriría si no se paga en esa instancia.",
+      "accion": "Verificá el remitente por la web del operador, el trámite ofrecido y el plazo. Pedí confirmación escrita antes de dejar vencer un aviso.",
+      "limite": "Un flujo promocional de 2025 no demuestra que el envío pase hoy a otro operador si no pagás.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P04",
+      "tema": "personal",
+      "red": "r/AmazonArgentina",
+      "fecha": "16 y 22/11/2026",
+      "tipo": "Experiencia",
+      "titulo": "Once artículos salieron en tres paquetes",
+      "links": [
+        "https://www.reddit.com/r/AmazonArgentina/comments/1xxrm24/rant_aliexpress_me_separo_mi_carrito_en_3/",
+        "https://www.reddit.com/r/AmazonArgentina/comments/1y2zbh1/update_y_psa_como_darte_cuenta_si_los_productos/"
+      ],
+      "observacion": "El comprador relata una sola compra en AliExpress, tres seguimientos, una entrega por operador privado y dos por Correo con pagos separados. Luego reconstruye el carrito para explicar la diferencia.",
+      "accion": "Armá una fila por guía y vinculá los artículos. Antes de comprar simulá los gastos de recibir varios bultos separados.",
+      "limite": "La segunda publicación es del mismo autor. La etiqueta comercial que propone como explicación es una hipótesis.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P05",
+      "tema": "personal",
+      "red": "r/AskArgentina",
+      "fecha": "02/11/2026",
+      "tipo": "Experiencia",
+      "titulo": "Un código de Cainiao y entrega de OCA",
+      "links": [
+        "https://www.reddit.com/r/AskArgentina/comments/1xlvhgr/alguno_compr%C3%B3_por_aliexpress_ultimamente_env%C3%ADo/"
+      ],
+      "observacion": "La persona no pudo cargar el código inicial en el portal postal. Actualizó el hilo al recibir un aviso de OCA y luego confirmó la entrega a domicilio.",
+      "accion": "Si el código no entra, primero identificá al distribuidor. Separá el seguimiento chino, la guía de ingreso y el número local.",
+      "limite": "Que haya llegado sin otro trámite visible no prueba qué impuestos se pagaron o qué cupo usó.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P06",
+      "tema": "personal",
+      "red": "r/AskArgentina",
+      "fecha": "24/09/2026",
+      "tipo": "Comentario",
+      "titulo": "Tres etapas en un envío de China Post",
+      "links": [
+        "https://www.reddit.com/r/AskArgentina/comments/1wp7fen/alguien_recibi%C3%B3_env%C3%ADos_de_china_post_en_argentina/"
+      ],
+      "observacion": "Ante una consulta por China Post, otra persona menciona casi tres semanas hasta Argentina, dos o tres días de Aduana y unos dos más para entregar.",
+      "accion": "Anotá compra, despacho, arribo, liberación y entrega. Compará etapas equivalentes con tu pedido.",
+      "limite": "Es una respuesta individual. No se acreditó coincidencia del servicio postal exacto.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P07",
+      "tema": "personal",
+      "red": "Sir Chandler",
+      "fecha": "01/07/2026",
+      "tipo": "Experiencia",
+      "titulo": "Compra del 12 de junio, entrega el 25",
+      "links": [
+        "https://www.sirchandler.com.ar/2026/07/comprar-en-aliexpress-cuanto-tardo-en-llegar-a-argentina/"
+      ],
+      "observacion": "El autor ubica la llegada al país el 22 y la recepción en San Vicente el 25. Reporta que no tuvo otro cobro al recibir.",
+      "accion": "Calculá por separado el tramo hasta Argentina y la última milla. En este caso sumaron 13 días corridos desde la compra.",
+      "limite": "Una crónica de consumo con publicidad en el sitio. No da un plazo garantizado ni un costo para otra compra.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P08",
+      "tema": "personal",
+      "red": "X",
+      "fecha": "08/07/2024",
+      "tipo": "Experiencia",
+      "titulo": "Quince días de viaje y cinco de procesamiento",
+      "links": [
+        "https://x.com/DamianCatanzaro/status/1810327076047593800"
+      ],
+      "observacion": "El autor de una guía de AliExpress distingue la llegada a Argentina de la notificación que le permitió declarar.",
+      "accion": "Preguntá por el último hito confirmado y el próximo evento. Un paquete arribado puede seguir pendiente de gestión.",
+      "limite": "Es anterior a los cambios de 2026. El mensaje reproducido en respuestas no suma otro caso.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P09",
+      "tema": "personal",
+      "red": "r/AmazonArgentina",
+      "fecha": "21/09/2026",
+      "tipo": "Pregunta",
+      "titulo": "Un pedido de pago adicional",
+      "links": [
+        "https://www.reddit.com/r/AmazonArgentina/comments/1wlzp3j/mailamericas_y_pago_de_impuestos_aduaneros/"
+      ],
+      "observacion": "La persona cuenta que recibió un pedido de USD 5,66 luego de una compra que expresa en pesos. Las respuestas sugieren cursos distintos.",
+      "accion": "Verificá la guía en el canal oficial y pedí desglose de tributo, servicio y anticipo. Convertí ambas monedas a la fecha correcta.",
+      "limite": "No hay liquidación verificada. No se puede concluir que el pedido sea correcto ni fraudulento.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P10",
+      "tema": "personal",
+      "red": "TuQuejaSuma",
+      "fecha": "Sin año visible",
+      "tipo": "Experiencia",
+      "titulo": "El pago figuraba pendiente y ya realizado",
+      "links": [
+        "https://tuquejasuma.com/mailamerica/reclamos/envio-retenido-hasta-pago-de-impuestos"
+      ],
+      "observacion": "El usuario dice que un sistema pedía pagar y otro mostraba el pago hecho. Según su actualización, soporte informó demora, cambió el estado y recibió el envío.",
+      "accion": "Abrí un caso con capturas fechadas y recibo. Solicitá conciliación antes de pagar de nuevo, sin perder el plazo.",
+      "limite": "El cierre describe un resultado individual. Una página de reclamos concentra problemas y no mide frecuencia.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P11",
+      "tema": "personal",
+      "red": "TuQuejaSuma",
+      "fecha": "Sin año visible",
+      "tipo": "Experiencia",
+      "titulo": "La causa del atasco era un trámite pendiente",
+      "links": [
+        "https://tuquejasuma.com/mailamerica/reclamos/paquete-atascado-en-mailamericas"
+      ],
+      "observacion": "Un comprador argentino de AliExpress relata que, tras contactar al operador y al correo local, hizo la declaración y debía retirarlo presencialmente.",
+      "accion": "Preguntá quién tiene el paquete y si falta una declaración, un turno o un documento.",
+      "limite": "El sitio lo rotula solucionado. El último relato visible todavía describe un retiro futuro.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P12",
+      "tema": "personal",
+      "red": "r/merval",
+      "fecha": "2024 (año aproximado)",
+      "tipo": "Pregunta",
+      "titulo": "Cupón de descuento y costo de envío",
+      "links": [
+        "https://www.reddit.com/r/merval/comments/1crj2ez/que_precio_declaro_en_un_env%C3%ADo_internacional_de/"
+      ],
+      "observacion": "El autor distingue descuento por cupón, precio de catálogo y flete al preguntar por el cálculo postal.",
+      "accion": "Conservá precio original, descuento, importe efectivo y flete. Ante una duda de valoración, solicitá el criterio del operador.",
+      "limite": "Las reglas del hilo deben contrastarse con el cronograma postal vigente.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "P13",
+      "tema": "personal",
+      "red": "r/DerechoGenial",
+      "fecha": "Hilo histórico",
+      "tipo": "Experiencia",
+      "titulo": "El teléfono de USD 300 y una liquidación mayor",
+      "links": [
+        "https://www.reddit.com/r/DerechoGenial/comments/1hftjlr/dhl_me_est%C3%A1_estafando/"
+      ],
+      "observacion": "Un comprador por eBay estimó USD 63. En la respuesta del operador que transcribe aparecen impuestos internos y gastos de gestión además de IVA. Otro participante habla de un flete de AliExpress mal documentado.",
+      "accion": "Solicitá posición, valor, flete real, bases, tributos y honorarios por separado. Contrastá factura y liquidación.",
+      "limite": "Caso argentino comparativo. El país de fabricación del teléfono no se infiere y las tasas de entonces no son un presupuesto actual.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C01",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "Hilo histórico",
+      "tipo": "Pregunta",
+      "titulo": "Vinilos para fabricar cuadros",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1cqn04l/experiencias_importando_desde_china_alibaba/"
+      ],
+      "observacion": "El autor plantea USD 200 con envío para traer impresos y enmarcarlos. Varios comentarios hablan de compras personales distintas.",
+      "accion": "Documentá qué insumo ingresa, cuál es la transformación y qué se vende. Contrastá el proceso con el art. 8 del Decreto 1/2010.",
+      "limite": "El presupuesto no es una importación ejecutada. Las respuestas no acreditan el tratamiento de un cuadro.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C02",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "12/09/2026",
+      "tipo": "Debate",
+      "titulo": "¿Multiplicar el precio de Alibaba por 2,5 o por 3?",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1we0fvr/dudas_importando_desde_china_courier_costos/"
+      ],
+      "observacion": "Una persona pregunta por reventa en varios canales. Una respuesta propone un multiplicador y otra insiste en contemplar peso, volumen y gastos. También discrepan acerca del monotributo.",
+      "accion": "Reconstruí el costo por rubro. Verificá quién importa y contrastá el art. 20 inc. f de la Ley 24.977 antes de ordenar.",
+      "limite": "No hay lote cerrado que permita validar ninguno de esos multiplicadores.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C03",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "03/08/2026",
+      "tipo": "Pregunta",
+      "titulo": "Empezar sin reputación en el canal de venta",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1ved28j/cero_experiencia_importando_quiero_traer_de_china/"
+      ],
+      "observacion": "El autor menciona ahorros de USD 2.000 a 3.000, interés por hogar y una unidad hipotética de USD 5. No tiene ventas previas en el canal.",
+      "accion": "Separá ahorro disponible de pérdida aceptable. Probá ventas con pocas unidades locales y reservá caja para devoluciones.",
+      "limite": "Otros usuarios hablan de gorras y cantidades diferentes. Esos datos no pertenecen al proyecto inicial.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C04",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "Hilo histórico",
+      "tipo": "Pregunta",
+      "titulo": "El courier acepta, pero ¿el régimen fiscal también?",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1cdxty7/monotributistaregimen_courier_simplificado/"
+      ],
+      "observacion": "Un monotributista pregunta por importar de Alibaba con finalidad comercial. En los comentarios aparece el art. 20 inc. f.",
+      "accion": "Usá el hilo como pista y abrí el texto actualizado. Aclarale al contador si importás vos o comprás a un mayorista local.",
+      "limite": "Una experiencia de entrega exitosa no descarta una incompatibilidad fiscal posterior.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C05",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "04/09/2025",
+      "tipo": "Pregunta",
+      "titulo": "Mil envases para un emprendimiento",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1n7xcbi"
+      ],
+      "observacion": "Se estudian unas 1.000 piezas de embalaje personalizadas por alrededor de USD 100. El comprador las describe como insumo.",
+      "accion": "Preguntá si integran un proceso de elaboración o si son sólo empaque para reventa. Pedí composición y aclaración sobre contacto con alimentos.",
+      "limite": "Cantidad y precio son tentativos. La palabra insumo no acredita una excepción fiscal.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C06",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "01/09/2026",
+      "tipo": "Pregunta",
+      "titulo": "Un recargo antidumping cambia toda la cuenta",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1w4cziz/problemas_con_el_antidumping_para_importar/"
+      ],
+      "observacion": "El autor dice que le informaron un recargo del 180% y que buscó excepciones con IA. No muestra los elementos suficientes para verificarlo.",
+      "accion": "Pedí resolución, descripción, origen, fábrica, exclusiones, base y unidad. Practicá con el expediente de termos del apartado de clasificación.",
+      "limite": "No se valida el porcentaje ni se lo aplica a ningún otro artículo.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C07",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "07/12/2025",
+      "tipo": "Pregunta",
+      "titulo": "Mayorista de Buenos Aires o importación al interior",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1pgaahr/consulta_soy_due%C3%B1o_de_un_comercio_ya_en_marcha_y/"
+      ],
+      "observacion": "Un comerciante inscripto con negocio en marcha compara su mayorista con traer 50 unidades y consulta por un depósito fiscal cercano.",
+      "accion": "Pedí números a la puerta del mismo local. Incluí traslado interno, honorarios, tiempos de retiro y cantidad mínima con cada ruta.",
+      "limite": "La cercanía del depósito no demuestra que reciba la operación o que el circuito resulte más barato.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C08",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "13/08/2026",
+      "tipo": "Pregunta",
+      "titulo": "El proveedor no despacha fuera de China",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1vnbdi1/warehouse_en_china_argentina/"
+      ],
+      "observacion": "Se evalúan unas cien unidades y un depósito chino para recibir compras de proveedores que sólo realizan envíos domésticos.",
+      "accion": "Identificá quién consolida, quién exporta, quién factura y cuál es el valor completo recibido en depósito.",
+      "limite": "No hay una empresa recomendada ni un precio de ruta probado.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C09",
+      "tema": "comercial",
+      "red": "r/ImportacionArgentina",
+      "fecha": "26/11/2026",
+      "tipo": "Pregunta",
+      "titulo": "Batas de Alibaba para empezar una tienda",
+      "links": [
+        "https://www.reddit.com/r/ImportacionArgentina/comments/1y69r27/quiero_empezar_a_importar_de_china_para_vender_en/"
+      ],
+      "observacion": "La persona busca cómo iniciar un negocio de batas. Aparecen ofertas de cursos y servicios entre las respuestas.",
+      "accion": "Antes de pedir una caja por talle, solicitá composición de fibras, medidas reales, tolerancia tras lavado, mezcla de talles y reglas de etiqueta.",
+      "limite": "No se verificó una compra. Los comentarios comerciales no acreditan a los prestadores.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C10",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "22/09/2026",
+      "tipo": "Pregunta",
+      "titulo": "Trescientas unidades y un flete junto con la mercadería",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1wmn829/importaci%C3%B3n_via_dhl/"
+      ],
+      "observacion": "Se consulta por un pedido comercial de 300 piezas, la regla de tres unidades, el pago y una oferta de transporte del vendedor.",
+      "accion": "Solicitá aceptación por modalidad comercial, valor FOB separado y soporte bancario. Confirmá por otra vía la parte fiscal.",
+      "limite": "La consulta no establece que el modelo esté libre de intervenciones.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C11",
+      "tema": "comercial",
+      "red": "r/merval",
+      "fecha": "Hilo histórico",
+      "tipo": "Pregunta",
+      "titulo": "Cuando un hilo todavía habla de USD 1.000",
+      "links": [
+        "https://www.reddit.com/r/merval/comments/1ayhbyy/r%C3%A9gimen_courier_simplificado/"
+      ],
+      "observacion": "El autor parte del límite que leyó en otra época y busca orientación sobre el courier.",
+      "accion": "Fechá las reglas de cada captura y comparalas con ARCA y su cronograma. El límite de valor puede cambiar sin que cambie el requisito de finalidad.",
+      "limite": "El monto histórico no es una referencia operativa para 2026.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C12",
+      "tema": "comercial",
+      "red": "ForoBeta",
+      "fecha": "29/10/2019",
+      "tipo": "Pregunta",
+      "titulo": "Dar el domicilio y esperar veinte unidades",
+      "links": [
+        "https://forobeta.com/temas/duda-alibaba-en-argentina.731506/"
+      ],
+      "observacion": "El proveedor pidió dirección y código postal. El comprador argentino pregunta si eso garantiza entrega a domicilio de veinte unidades.",
+      "accion": "Pedí servicio, consignatario, régimen, despacho, responsable de tributos y costo hasta la puerta por escrito.",
+      "limite": "Caso anterior a las reformas. La solicitud de una dirección también puede ser sólo para cotizar.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C13",
+      "tema": "comercial",
+      "red": "r/NegociosArgentina",
+      "fecha": "Hilo de 2025",
+      "tipo": "Comentario",
+      "titulo": "La dificultad apareció al intentar pagar",
+      "links": [
+        "https://www.reddit.com/r/NegociosArgentina/comments/1jcmjnt/como_importo_de_china/"
+      ],
+      "observacion": "Una persona que dice haber importado por Alibaba describe rechazos de tarjeta y pocas opciones de pago disponibles en su experiencia.",
+      "accion": "Validá con banco y plataforma el medio de pago antes de aceptar un plazo, sobre todo si el cobro lo procesa un tercero.",
+      "limite": "El comentario no identifica banco, importe ni motivo de rechazo. No acredita una restricción general.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "C14",
+      "tema": "comercial",
+      "red": "LinkedIn",
+      "fecha": "Sin fecha exacta",
+      "tipo": "Opinión profesional",
+      "titulo": "Qué revisar además del código sugerido por la fábrica",
+      "links": [
+        "https://es.linkedin.com/posts/matias-weis_los-3-errores-m%C3%A1s-costosos-al-importar-en-activity-7455243901390536704-aiCA"
+      ],
+      "observacion": "Una publicación profesional organiza los riesgos en clasificación, costos completos y contingencias por demoras.",
+      "accion": "Pedí al asesor que explique por qué descartó la segunda posición posible y que desglose los costos de cada jornada extra.",
+      "limite": "Es una recomendación profesional publicada en una red, sin declaración aduanera adjunta.",
+      "zona": "Argentina"
+    },
+    {
+      "id": "S01",
+      "tema": "proveedores",
+      "red": "ForoBeta",
+      "fecha": "11/05/2017",
+      "tipo": "Experiencia",
+      "titulo": "El público ya existía antes de la primera compra",
+      "links": [
+        "https://forobeta.com/temas/importar-de-china-un-negocio-rentable-mi-experiencia.570609/"
+      ],
+      "observacion": "El autor cuenta que empezó en 2012 al observar consultas de un grupo que frecuentaba su comercio. Probó con un artículo y después amplió el surtido.",
+      "accion": "Registrá pedidos concretos de una comunidad que conozcas, probá una referencia y medí también lo que no rota.",
+      "limite": "Caso histórico sin confirmación de la jurisdicción ni contabilidad verificable. Los porcentajes del relato no prueban margen neto.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "S02",
+      "tema": "proveedores",
+      "red": "ForoCoches",
+      "fecha": "02/09/2024",
+      "tipo": "Pregunta",
+      "titulo": "Cinco unidades mayoristas cuestan menos que una minorista",
+      "links": [
+        "https://forocoches.com/foro/showthread.php?t=10080800"
+      ],
+      "observacion": "Un participante compara una publicación de EUR 45 en AliExpress con un mínimo de cinco a EUR 5 en Alibaba, supuestamente con transporte.",
+      "accion": "Compará variante, material, dimensiones, cantidad vendible y cotización final. Calculá qué pasa si sólo necesitás una.",
+      "limite": "El texto no demuestra que sean el mismo producto ni que se concretara la compra.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "S03",
+      "tema": "proveedores",
+      "red": "r/1688",
+      "fecha": "06/12/2026",
+      "tipo": "Promoción identificada",
+      "titulo": "Qué cambia detrás de dos publicaciones parecidas",
+      "links": [
+        "https://www.reddit.com/r/1688/comments/1yedjdl/i_work_in_sourcing_in_shenzhen_a_few_things_worth/"
+      ],
+      "observacion": "Una persona vinculada a una empresa de compras en Shenzhen enumera volumen, especificación y embalaje como razones de diferencias entre ofertas de 1688.",
+      "accion": "Enviá la misma ficha a ambos y pedí evidencia de producción o de su rol de intermediario.",
+      "limite": "La fuente vende servicios de búsqueda. Sus recomendaciones no verifican un proveedor particular.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "S04",
+      "tema": "proveedores",
+      "red": "r/ecommerce",
+      "fecha": "2024 (año aproximado)",
+      "tipo": "Experiencia",
+      "titulo": "El agente compra, empaca y despacha",
+      "links": [
+        "https://www.reddit.com/r/ecommerce/comments/1csppl5/1688_to_usa/"
+      ],
+      "observacion": "Un vendedor con destino EE. UU. compra en 1688 mediante un agente y atribuye parte del costo a los servicios adicionales. Menciona un 22% de beneficio sin explicar la base.",
+      "accion": "Pedí el costo de compra, tipo de cambio, recepción, empaque y transporte en líneas independientes. Cotizá otra combinación para el mismo destino.",
+      "limite": "No hay definición de rentabilidad ni desglose suficiente para comparar porcentajes.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "S05",
+      "tema": "proveedores",
+      "red": "r/Alibaba",
+      "fecha": "2021 (año aproximado)",
+      "tipo": "Pregunta",
+      "titulo": "¿Cuánto agregó el agente al precio?",
+      "links": [
+        "https://www.reddit.com/r/Alibaba/comments/po8cnb/using_a_sourcing_agent_in_china/"
+      ],
+      "observacion": "El comprador cree haber encontrado un agente, pero no sabe qué recargo se incorporó al valor de la mercadería.",
+      "accion": "Pedí si cobra comisión explícita, margen sobre factura o remuneración del vendedor. Acordá acceso a una cotización original cuando sea posible.",
+      "limite": "La sospecha por sí sola no prueba un sobreprecio oculto.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "S06",
+      "tema": "proveedores",
+      "red": "Shopify Community",
+      "fecha": "14/04/2026",
+      "tipo": "Debate",
+      "titulo": "Un proveedor para todos los canales",
+      "links": [
+        "https://community.shopify.com/t/how-do-you-decide-when-to-stop-sourcing-from-one-supplier-and-diversify/607636"
+      ],
+      "observacion": "Un equipo explica que operar con una sola fuente simplifica la calidad pero una demora puede dejar todos los canales sin stock a la vez.",
+      "accion": "Calculá cuántos días cubre el stock y cuánto tarda homologar una alternativa. Probá una segunda muestra antes de una urgencia.",
+      "limite": "Es un dilema de operación. No hay un umbral universal de ventas para diversificar.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "S07",
+      "tema": "proveedores",
+      "red": "Shopify Community",
+      "fecha": "29/07/2024",
+      "tipo": "Experiencia",
+      "titulo": "Stock publicado que el proveedor no tiene",
+      "links": [
+        "https://community.shopify.com/t/challenges-with-shopify-dropshipping-issues-with-supplier-integration-and-order-fulfillment/343458"
+      ],
+      "observacion": "La tienda reporta desajustes de catálogo, disponibilidad y demoras en la preparación de pedidos bajo venta con despacho de terceros.",
+      "accion": "Probá una variante agotada, una cancelación y una actualización tardía antes de anunciar. Definí reserva y corte de ventas.",
+      "limite": "Es un caso de venta con despacho delegado. No informa las formalidades de una importación propia.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "S08",
+      "tema": "proveedores",
+      "red": "Shopify Community",
+      "fecha": "21/07/2021",
+      "tipo": "Experiencia",
+      "titulo": "La integración no garantizó la entrega",
+      "links": [
+        "https://community.shopify.com/t/what-are-my-legal-rights-as-a-shopify-store-owner-with-chinese-fulfillment-issues/54430"
+      ],
+      "observacion": "Un comercio de impresión bajo demanda relata retrasos con proveedores chinos integrados a su tienda y dudas sobre sus condiciones de responsabilidad.",
+      "accion": "Revisá tiempos, reimpresión, reintegros y canal de reclamo para pedidos ya vendidos. Simulá una demora en temporada alta.",
+      "limite": "Los pedidos mensuales y el gasto comercial son autorreportados. Las obligaciones locales se analizan aparte.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L01",
+      "tema": "flete",
+      "red": "ForoBeta",
+      "fecha": "25/10/2023",
+      "tipo": "Cálculo del autor",
+      "titulo": "Un metro cúbico dejó poco margen",
+      "links": [
+        "https://forobeta.com/temas/importar-desde-alibaba.973491/"
+      ],
+      "observacion": "El participante presenta 50 piezas a USD 6 y USD 465 de transporte por el metro cúbico. Rehaciendo la cuenta, (300 + 465) / 50 = USD 15,30 antes de otros gastos. Dice ver venta local a USD 15–20.",
+      "accion": "A USD 20 quedarían sólo USD 4,70 por unidad para todo lo demás. Pedí medidas encastradas y cotizá otro modo de transporte.",
+      "limite": "No se identifica aquí una tarifa argentina ni se confirma una factura final. Es una comparación de oferta.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L02",
+      "tema": "flete",
+      "red": "UK Business Forums",
+      "fecha": "10/08/2022",
+      "tipo": "Pregunta",
+      "titulo": "Los USD 160 hasta puerto que nadie entendía",
+      "links": [
+        "https://www.ukbusinessforums.co.uk/threads/first-timer-alibaba-order-china-to-uk.419226/"
+      ],
+      "observacion": "El comprador tenía una oferta del agente basada en FOB. El proveedor mencionaba USD 160 para llegar al puerto. No quedaba claro si ya estaban en el precio.",
+      "accion": "Pedí una línea hasta el punto de entrega, aclaración de qué precio era EXW o FOB y qué cobra el agente desde allí.",
+      "limite": "Sin oferta firmada no se sabe si era un duplicado o el cambio de alcance.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L03",
+      "tema": "flete",
+      "red": "UK Business Forums",
+      "fecha": "25/01/2025",
+      "tipo": "Experiencia",
+      "titulo": "Otro puerto y tres recargos inesperados",
+      "links": [
+        "https://www.ukbusinessforums.co.uk/threads/unexpected-terminal-handling-charges-thc-uk-from-china.428202/"
+      ],
+      "observacion": "Al cambiar de puerto británico, un importador reporta aparecer cargos por contingencia, combustible y ajuste monetario en una operación supuestamente CIF.",
+      "accion": "Pedí tarifario de destino, moneda, base, responsable y vigencia de cada recargo antes de embarcar.",
+      "limite": "No se dictamina que los cargos sean legítimos ni que existan en Buenos Aires.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L04",
+      "tema": "flete",
+      "red": "r/shipping y r/logistics",
+      "fecha": "13/02/2023",
+      "tipo": "Experiencia",
+      "titulo": "Un transbordo más caro que el flete original",
+      "links": [
+        "https://www.reddit.com/r/shipping/comments/111f1q5/lcl_shipment_with_cif_terms_charged_for_port_cost/",
+        "https://www.reddit.com/r/logistics/comments/111f7y3/lcl_shipment_cif_terms_charged_for_port_cost_that/"
+      ],
+      "observacion": "Una compra en Alibaba bajo CIF y carga consolidada hacia el Caribe recibe, según el relato, una factura por servicios en Panamá superior al flete abonado. Se condiciona la liberación al pago.",
+      "accion": "Pedí ruta, transbordos y agente de destino. Contrastá contrato de venta, documento de transporte y tarifa del consolidador.",
+      "limite": "El mismo relato apareció en dos comunidades. Se cuenta una sola vez. Falta el resultado de la disputa.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L05",
+      "tema": "flete",
+      "red": "r/freightforwarding",
+      "fecha": "2024 (año aproximado)",
+      "tipo": "Experiencia",
+      "titulo": "Ocho a doce pallets cada dos meses",
+      "links": [
+        "https://www.reddit.com/r/freightforwarding/comments/19f0yr8/good_ways_to_lower_cost_of_lcl/"
+      ],
+      "observacion": "Una empresa que opera China–EE. UU. usa agentes distintos en origen y destino y pregunta cómo reducir los cargos de la estación de carga consolidada.",
+      "accion": "Pedí tres ofertas equivalentes, con dos agentes, con un coordinador integral y con contenedor completo. Incluí devolución del equipo.",
+      "limite": "El volumen del autor no fija el punto de cambio entre LCL y FCL para Argentina.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L06",
+      "tema": "flete",
+      "red": "r/freightforwarding",
+      "fecha": "05/01/2024",
+      "tipo": "Experiencia",
+      "titulo": "El cargo de desconsolidación sin base visible",
+      "links": [
+        "https://www.reddit.com/r/freightforwarding/comments/18zekg8/can_someone_verify_if_these_charges_are/"
+      ],
+      "observacion": "Una primera importación CIF genera dudas sobre gastos de terminal y CFS. En comentarios sugieren contrastar las unidades cobradas contra el conocimiento de embarque.",
+      "accion": "Pedí peso, volumen, mínimo y tarifa usados. Rehacé el cálculo con las medidas documentadas.",
+      "limite": "Los comentarios no sustituyen la factura, el acuerdo de transporte ni la documentación de la terminal.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L07",
+      "tema": "flete",
+      "red": "Whirlpool",
+      "fecha": "09/01/2023",
+      "tipo": "Pregunta",
+      "titulo": "¿Qué queda pendiente con DAP?",
+      "links": [
+        "https://forums.whirlpool.net.au/archive/36yzn8v2"
+      ],
+      "observacion": "Una consulta australiana de aproximadamente AUD 1.500 mezcla descarga, gastos portuarios, entrega y despacho al leer la propuesta de Alibaba.",
+      "accion": "Definí destino exacto, quién despacha y quién descarga. Pedí por escrito los cargos expresamente excluidos.",
+      "limite": "Las obligaciones tributarias australianas no se aplican al destino argentino.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L08",
+      "tema": "flete",
+      "red": "Whirlpool",
+      "fecha": "20/10/2016",
+      "tipo": "Experiencia",
+      "titulo": "El envío pagado terminaba en puerto",
+      "links": [
+        "https://forums.whirlpool.net.au/thread/35x252x9"
+      ],
+      "observacion": "Un comprador relata haber pagado el envío de Alibaba suponiendo entrega domiciliaria. Luego descubre que el punto final era el puerto y desconoce los documentos necesarios.",
+      "accion": "Preguntá hasta qué dirección llega el precio y qué documento habilita el retiro. Verificá al agente local antes de autorizar salida.",
+      "limite": "El hilo es histórico y no permite estimar gastos actuales.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L09",
+      "tema": "flete",
+      "red": "Rankia",
+      "fecha": "05/08/2025",
+      "tipo": "Pregunta",
+      "titulo": "DDP y documentación a nombre del comprador",
+      "links": [
+        "https://www.rankia.com/foros/bancos-cajas/temas/6934482-importacion-ddp-recargo-equivalencia"
+      ],
+      "observacion": "El autor recibe criterios distintos sobre cómo registrar fiscalmente una operación DDP en España y qué cambia si el despacho figura a su nombre.",
+      "accion": "Para Argentina, pedí quién importa y qué comprobante recibís. Revisá una copia anonimizada con el contador.",
+      "limite": "Las declaraciones y tributos que se nombran pertenecen a España.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L10",
+      "tema": "flete",
+      "red": "MoneySavingExpert",
+      "fecha": "17/07/2009",
+      "tipo": "Pregunta",
+      "titulo": "Un sofá cotizado hasta Liverpool",
+      "links": [
+        "https://forums.moneysavingexpert.com/discussion/1821357/buying-from-china-cif-shenzhen-to-liverpool"
+      ],
+      "observacion": "La primera oferta del comprador ronda GBP 700 bajo CIF y deja abiertos el retiro en puerto, almacenaje y trayecto interior.",
+      "accion": "Incluí descarga y transporte hasta el lugar donde realmente vas a usar o almacenar el bien. Consultá restricciones por volumen y acceso.",
+      "limite": "Se conserva por la pregunta logística. Es demasiado antiguo para inferir importes o normas.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "L11",
+      "tema": "flete",
+      "red": "r/Business_in_China",
+      "fecha": "18/11/2026",
+      "tipo": "Experiencia",
+      "titulo": "El costo final de una compra en 1688",
+      "links": [
+        "https://www.reddit.com/r/Business_in_China/comments/1xzs20d/just_got_hit_with_surprise_fees_on_a_china/"
+      ],
+      "observacion": "Una persona atribuye la pérdida de margen a comisiones del agente, envío, cargos de manejo y tributos de otro mercado.",
+      "accion": "Reconciliá la cotización del agente con su factura y las de los demás proveedores. Identificá rubros que el agente no controlaba.",
+      "limite": "Falta desglose verificable. No se trasladan los tributos europeos al cálculo local.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "Q01",
+      "tema": "calidad",
+      "red": "r/Alibaba",
+      "fecha": "2023 (año aproximado)",
+      "tipo": "Experiencia",
+      "titulo": "Un segundo pedido salió sin reinspección",
+      "links": [
+        "https://www.reddit.com/r/Alibaba/comments/10vn39c/manufacturer_failed_the_inspection_badly_and_they/"
+      ],
+      "observacion": "Tras un primer pedido de 2.000 unidades, el autor encargó 10.000. Cuando fue el inspector la producción estaba incompleta. La fábrica prometió otra visita y, según el comprador, despachó sin hacerla.",
+      "accion": "Condicioná por escrito embarque y saldo al informe del lote terminado. Definí quién avisa al transportista que queda autorizado a retirar.",
+      "limite": "El problema que describe es la falta de reinspección. Se desconoce el estado real de las 10.000 unidades.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "Q02",
+      "tema": "calidad",
+      "red": "r/FulfillmentByAmazon",
+      "fecha": "Hilo histórico",
+      "tipo": "Experiencia",
+      "titulo": "Noventa y ocho defectos no equivalen a 98 piezas malas",
+      "links": [
+        "https://www.reddit.com/r/FulfillmentByAmazon/comments/8xqozs/inspection_failed_at_suppliers_factory/"
+      ],
+      "observacion": "El autor señala 1.429 piezas, muestra de 315, cuatro defectos mayores y 94 menores. Reporta que la inspección falló.",
+      "accion": "Pedí cantidad de unidades afectadas, criterio pactado, ubicación de defectos, evidencia, reproceso y plan de reinspección.",
+      "limite": "Una pieza puede tener varios defectos. Sin el informe no se infiere porcentaje de unidades malas del lote.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "Q03",
+      "tema": "calidad",
+      "red": "Amazon Seller Forums",
+      "fecha": "Hilo histórico",
+      "tipo": "Experiencia",
+      "titulo": "Seña del 30% y dos inspecciones rechazadas",
+      "links": [
+        "https://sellercentral.amazon.com/seller-forums/discussions/t/268d9a55344f51b2745d915797809ba2"
+      ],
+      "observacion": "Un comprador de 600 piezas personalizadas dice que no coincidió con la fábrica sobre los defectos admisibles. Reporta rechazo inicial del reintegro parcial solicitado.",
+      "accion": "Acordá gravedad, umbral y remedio antes de pagar. Adjuntá ejemplos visuales a la orden y pactá quién asume la segunda revisión.",
+      "limite": "No se conoce la decisión final ni la evidencia revisada por la plataforma.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "Q04",
+      "tema": "calidad",
+      "red": "r/Alibaba",
+      "fecha": "07/05/2026",
+      "tipo": "Experiencia",
+      "titulo": "Un reintegro informado un año después",
+      "links": [
+        "https://www.reddit.com/r/Alibaba/comments/1t6196n/alibaba_10k_nondelivery_trade_assurance_order/"
+      ],
+      "observacion": "El autor dice que una orden DDP de mayo de 2025 superior a USD 10.000 terminó en reintegro total. Relata meses de disputa y documentos de embarque faltantes.",
+      "accion": "Archivá versión de la orden, cláusulas, hitos y pruebas de transporte. Anotá el primer vencimiento y el capital en riesgo durante el reclamo.",
+      "limite": "Es un desenlace relatado. No demuestra que otras coberturas respondan igual o que se pueda esperar un año para iniciar el reclamo.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "Q05",
+      "tema": "calidad",
+      "red": "r/Alibaba",
+      "fecha": "02/11/2026",
+      "tipo": "Experiencia",
+      "titulo": "El seguimiento marcaba entrega en otro país",
+      "links": [
+        "https://www.reddit.com/r/Alibaba/comments/1xlycvf/alibaba_supplier_admitted_uploading_temporary/"
+      ],
+      "observacion": "La persona dice haber pagado USD 1.297,68 por componentes personalizados. Según su relato, el número mostraba entrega dentro de China y el destino acordado era Texas. Al publicar pedía orientación.",
+      "accion": "Si el estado cambia sin documento válido, revisá destinatario, trayecto y prueba de aceptación. Escalá la discrepancia dentro de los plazos de cada canal.",
+      "limite": "No hay fallo ni devolución final verificados. No se imputa fraude al proveedor.",
+      "zona": "Internacional"
+    },
+    {
+      "id": "Q06",
+      "tema": "calidad",
+      "red": "ForoCoches",
+      "fecha": "23/01/2025",
+      "tipo": "Pregunta",
+      "titulo": "El proveedor ofrece declarar otra cifra",
+      "links": [
+        "https://forocoches.com/foro/showthread.php?t=10231575"
+      ],
+      "observacion": "En una consulta de compra internacional el vendedor habría ofrecido consignar un valor elegido por el comprador.",
+      "accion": "Rechazá la propuesta. Exigí descripción y valor reales, y conservá oferta, factura, descuento y pago. Si insiste, descartá al vendedor.",
+      "limite": "La pregunta no prueba cómo terminó la operación y los comentarios sobre Aduana extranjera no son asesoramiento local.",
+      "zona": "Internacional"
+    }
+  ]
+}

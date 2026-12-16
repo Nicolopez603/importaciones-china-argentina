@@ -1,0 +1,2 @@
+Estado;Pedido;Lote;Caja;Unidad;SKU y versión;Control;Resultado esperado;Observado;Gravedad;Evidencia;Responsable;Acción;Vencimiento;Cierre
+Ejemplo ficticio;E1;L1;B3;7;SOP-01 R1;Ancho en punto A;99 a 101 mm;98 mm;Revisar según acuerdo;Foto de medición pendiente;Inspector;Aislar y consultar;;Pendiente

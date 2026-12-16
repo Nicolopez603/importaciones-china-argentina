@@ -1,0 +1,11 @@
+Pedido;Vía;Operador;Regla e hito;Fecha prevista;Fecha real;Vencimiento del aviso;Días libres;Costo diario y moneda;Responsable;Referencia privada;Próxima acción;Estado
+;;;Aprobación de documentación;;;;;;;;;Pendiente
+;;;Inspección;;;;;;;;;Pendiente
+;;;Embarque;;;;;;;;;Pendiente
+;;;Arribo;;;;;;;;;Pendiente
+;;;Solicitud de destinación;;;;;;;;;Pendiente
+;;;Libramiento;;;;;;;;;Pendiente
+;;;Retiro;;;;;;;;;Pendiente
+;;;Revisión al recibir;;;;;;;;;Pendiente
+;;;Cierre bancario;;;;;;;;;Pendiente
+;;;Cierre de reclamos;;;;;;;;;Pendiente

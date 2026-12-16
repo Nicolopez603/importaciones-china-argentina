@@ -1,0 +1,10 @@
+# Copias privadas de las operaciones y configuración local
+privado/
+operaciones-reales/
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.pyc
+.DS_Store

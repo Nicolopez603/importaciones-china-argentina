@@ -1,0 +1,3 @@
+Estado;Proveedor;SKU;Revisión;Cantidad;Moneda;Precio unitario;Incoterm;Punto de entrega;Gastos hasta punto común;Total comparable;Mínimo por color;Bultos;Dimensiones cm;Peso bruto kg por bulto;Plazo;Vigencia;Identidad validada;Documentos;Decisión
+Ejemplo ficticio;A;SOP-01;R1;100;USD;2,80;EXW;Planta A;85;365;Pendiente;Pendiente;Pendiente;Pendiente;Pendiente;Pendiente;Pendiente;Pendiente;Esperar
+Ejemplo ficticio;B;SOP-01;R1;100;USD;3,25;FCA;Depósito común;0;325;Pendiente;Pendiente;Pendiente;Pendiente;Pendiente;Pendiente;Pendiente;Pendiente;Esperar

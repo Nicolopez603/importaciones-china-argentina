@@ -1,0 +1,8 @@
+Pedido;Día o fecha;Hito;Moneda;Flujo con signo;Acumulado;Comprobante;Estado
+Ejemplo ficticio;Día 0;Seña;USD;-90;-90;;Simulado
+Ejemplo ficticio;Día 15;Saldo y control;USD;-240;-330;;Simulado
+Ejemplo ficticio;Día 20;Origen / flete / seguro;USD;-170;-500;;Simulado
+Ejemplo ficticio;Día 30;Destino y tributos;USD;-230;-730;;Simulado
+Ejemplo ficticio;Día 50;Cobro de 40 neto de variables;USD;328;-402;;Simulado
+Ejemplo ficticio;Día 80;Cobro de 55 neto de variables;USD;451;49;;Simulado
+Ejemplo ficticio;Día 100;Ahorro por aplicación del crédito;USD;80;129;;Simulado
